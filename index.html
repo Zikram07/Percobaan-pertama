@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Pribadi - Zikram</title>
+   
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif; 
+      margin: 0; 
+      padding: 0; 
+      background-color: #6495ed ; 
+      color: #333; 
+    }
+
+    header {
+      background-color: #6a5acd;
+      color: white;
+      text-align: center; 
+      padding: 20px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    }
+
+    header h1 {
+      margin: 0;
+      letter-spacing: 2px; 
+      text-transform: uppercase; 
+    }
+
+    nav {
+      background-color: #483d8b;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none; 
+      margin: 0 15px;
+      font-weight: bold; 
+      transition: color 0.3s ease; 
+    }
+
+    nav a:hover {
+      color: #90e0ef;
+    }
+
+    .container {
+      display: flex; 
+      justify-content: center; 
+      align-items: flex-start; 
+      gap: 20px; 
+      padding: 30px;
+      flex-wrap: wrap; 
+    }
+
+    .profile {
+      background-color: white;
+      border-radius: 10px; 
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 300px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .profile img {
+      width: 150px; 
+      height: 150px; 
+      border-radius: 50%; 
+      object-fit: cover; 
+      border: 3px solid #0077b6; 
+    }
+
+    .profile h2 {
+      color: #0077b6;
+      margin: 10px 0;
+    }
+
+    .about {
+      flex: 1;
+      background: linear-gradient(135deg, #caf0f8, #ade8f4); 
+      border-radius: 10px;
+      padding: 20px;
+      line-height: 1.6; 
+    }
+
+    .about h3 {
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #6a5acd;
+      color: white;
+      position: relative; 
+      bottom: 0;
+      width: 100%; 
+    }
+
+    .btn {
+      background-color: #0077b6;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #023e8a;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <font face="rockwell">
+    <h1>Profil Pribadi</h1>
+    </font>
+  </header>
+
+  <nav>
+    <font face="rockwell">
+    <a href="#">Profile</a>
+    <a href="#">Gallery</a>
+    <a href="#">Kontak</a>
+    </font>
+  </nav>
+
+  <div class="container">
+    <div class="profile">
+      <img src="Foto 4.jpg" alt="Foto Profil">
+      <font face="rockwell">
+      <h2>Zikram</h2>
+      <p>Saya adalah mahasiswa dari Universitas Pamulang dan saya mengambil Program Studi Sistem Informasi</p>
+      </font>
+      <button class="btn"><font face="rockwell">Hubungi Saya</font></button>
+    </div>
+
+    <div class="about">
+        <font face="rockwell">
+      <h3>Home</h3>
+      <p>Selamat datang pada halaman website saya....<br>
+Terimakasih anda telah bergabung dan berkunjung pada situs kami, kami berharap anda memperoleh informasi yang anda inginkan dan anda cari
+Situs ini berisi informasi sekitar materi yang berhubungan dengan programming web, diantaranya: HTML, CSS, PHP, MySQL, dan materi atau artikel lain sekitar web.</p>
+      <h3>Keterampilan</h3>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>Python</li>
+      </ul>
+        </font>
+    </div>
+  </div>
+
+  <footer>
+    <font face="rockwell">
+    &copy; This Website was Created by Zikri Ramadhan | NIM: 251011701066
+    </font>
+  </footer>
+    
+</body>
+</html>
